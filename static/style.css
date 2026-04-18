@@ -1,0 +1,28 @@
+/*dashboard*/
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 80px;
+}
+
+nav {
+    background: #333;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+button {
+    padding: 10px 18px;
+    border: none;
+    background: #ff5722;
+    color: white;
+}
